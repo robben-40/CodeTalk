@@ -1,0 +1,42 @@
+{
+  "20261206-194330-964555b7": {
+    "sample_id": "baseline_01",
+    "condition": "baseline"
+  },
+  "20261206-194435-7baefebc": {
+    "sample_id": "baseline_02",
+    "condition": "baseline"
+  },
+  "20261206-194529-1a9b47c6": {
+    "sample_id": "baseline_03",
+    "condition": "baseline"
+  },
+  "20261206-194627-fe7245ff": {
+    "sample_id": "noisy_01",
+    "condition": "noisy"
+  },
+  "20261206-194715-c0c5d78f": {
+    "sample_id": "noisy_02",
+    "condition": "noisy"
+  },
+  "20261206-194802-dd3c91d7": {
+    "sample_id": "noisy_03",
+    "condition": "noisy"
+  },
+  "20261206-194857-96abc325": {
+    "sample_id": "noisy_04",
+    "condition": "noisy"
+  },
+  "20261206-194958-d063f0bf": {
+    "sample_id": "fast_speech_01",
+    "condition": "fast_speech"
+  },
+  "20261206-195037-4640ae4a": {
+    "sample_id": "fast_speech_02",
+    "condition": "fast_speech"
+  },
+  "20261206-195118-830133e8": {
+    "sample_id": "fast_speech_03",
+    "condition": "fast_speech"
+  }
+}

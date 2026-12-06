@@ -18,7 +18,8 @@ DEFAULT_REFS = EVAL_DIR / "ground_truth" / "references.json"
 DEFAULT_OUT = EVAL_DIR / "results"
 DEFAULT_SESSIONS_DIR = DEFAULT_OUT / "sessions"
 DEFAULT_MANIFEST = DEFAULT_OUT / "sessions_manifest.json"
-BASELINE = "baseline_clean"
+BASELINE = "baseline"
+BASELINE_CONDITIONS = {"baseline", "baseline_clean"}
 
 
 def normalize(text: str) -> str:
@@ -83,6 +84,15 @@ def score(reference: str, hypothesis: str) -> dict:
 def load_texts(path: Path) -> dict[str, dict]:
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     out: dict[str, dict] = {}
+    if isinstance(data, list):
+        for item in data:
+            if not isinstance(item, dict) or not item.get("id"):
+                continue
+            sid = str(item["id"])
+            text = str(item.get("text", ""))
+            cond = item.get("condition")
+            out[sid] = {"text": text, "condition": cond or (sid.split("/")[0] if "/" in sid else "default")}
+        return out
     for sid, val in data.items():
         text = val.get("text", "") if isinstance(val, dict) else str(val)
         cond = val.get("condition") if isinstance(val, dict) else None
@@ -254,10 +264,10 @@ def main() -> int:
     write_csv(args.out_dir / "wer_per_sample.csv", per_sample)
     write_csv(args.out_dir / "wer_summary.csv", summary)
 
-    base = next((r["WER"] for r in summary if r["condition"] == BASELINE), None)
+    base = next((r["WER"] for r in summary if r["condition"] in BASELINE_CONDITIONS), None)
     print(f"{'Kondisi':<22}{'Sampel':>7}{'N':>7}{'S':>5}{'D':>5}{'I':>5}{'WER':>9}{'CER':>9}{'ΔWER':>9}")
     for r in summary:
-        delta = f"{(r['WER'] - base) * 100:+.1f}pp" if base is not None and r["condition"] != BASELINE else "-"
+        delta = f"{(r['WER'] - base) * 100:+.1f}pp" if base is not None and r["condition"] not in BASELINE_CONDITIONS else "-"
         print(f"{r['condition']:<22}{r['samples']:>7}{r['N']:>7}{r['S']:>5}{r['D']:>5}{r['I']:>5}"
               f"{r['WER'] * 100:>8.1f}%{r['CER_mean'] * 100:>8.1f}%{delta:>9}")
     print(f"\nTersimpan di: {args.out_dir}/wer_per_sample.csv dan wer_summary.csv")

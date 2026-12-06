@@ -1,0 +1,4 @@
+condition,sessions,steps,e2e_mean_ms,e2e_p50_ms,e2e_p95_ms,e2e_max_ms,e2e_within_target_pct,asr_mean_ms,asr_p95_ms,rtf_mean,rtf_p95,rtf_max,overruns,overrun_pct,rtf_ok
+baseline,3,127,1336.272,1296.449,1488.06,3205.572,95.3,1280.19,1453.054,0.353,0.557,1.407,127,100.0,True
+fast_speech,3,73,1529.091,1486.872,1989.652,2331.026,57.5,1462.894,1892.013,0.418,0.844,1.624,73,100.0,True
+noisy,4,144,1401.666,1361.737,1737.678,2316.397,84.7,1339.384,1633.711,0.381,0.617,2.16,144,100.0,True

@@ -1,0 +1,11 @@
+id,condition,N,S,D,I,WER,CER
+baseline_01,baseline,133,22,7,1,0.2256,0.1196
+baseline_02,baseline,107,18,8,0,0.243,0.1285
+baseline_03,baseline,112,17,3,2,0.1964,0.0773
+fast_speech_01,fast_speech,89,18,9,3,0.3371,0.164
+fast_speech_02,fast_speech,105,30,8,1,0.3714,0.2135
+fast_speech_03,fast_speech,97,22,2,4,0.2887,0.1048
+noisy_01,noisy,94,15,1,6,0.234,0.1169
+noisy_02,noisy,79,17,2,3,0.2785,0.2109
+noisy_03,noisy,110,32,9,1,0.3818,0.2042
+noisy_04,noisy,120,32,7,2,0.3417,0.1692

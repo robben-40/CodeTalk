@@ -37,10 +37,7 @@ yarn-debug.log*
 pnpm-lock.yaml
 
 # Audio recordings & evaluation outputs
-evaluation/audio_samples/**/*.wav
-evaluation/audio_samples/**/*.mp3
-evaluation/audio_samples/**/*.m4a
-evaluation/results/*
+/evaluation/results/sessions/*
 !evaluation/results/.gitkeep
 
 # OS & Editor
