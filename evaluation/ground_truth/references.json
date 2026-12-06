@@ -1,3 +1,65 @@
-{
-  "tugas": "Orang 5"
-}
+[
+  {
+    "id": "baseline_01",
+    "file": "evaluation/audio_samples/baseline_clean/Baseline 1.m4a.mp3",
+    "condition": "baseline_clean",
+    "text": "Kita mulai dari baris include stdio.h, supaya kita bisa memakai fungsi printf. Lalu kita definisikan fungsi faktorial dengan tipe return int dan satu parameter int bernama n. Di dalamnya ada if n sama dengan sama dengan nol, return satu. Ini base case-nya. Kalau tidak terpenuhi, baris berikutnya me-return n dikali faktorial n minus satu, jadi fungsi memanggil dirinya sendiri dengan argumen yang makin kecil. Pindah ke fungsi main, kita deklarasikan variabel angka bertipe int dengan nilai lima. Lalu printf dipanggil dengan format persen d dua kali. Yang pertama diisi angka, yang kedua diisi hasil pemanggilan faktorial angka. Saat dijalankan, faktorial lima memanggil faktorial empat, tiga, dua, satu, sampai nol yang me-return satu. Lalu hasilnya dikalikan balik, dan outputnya seratus dua puluh. Terakhir, return nol menandakan program selesai tanpa error."
+  },
+  {
+    "id": "baseline_02",
+    "file": "evaluation/audio_samples/baseline_clean/Baseline 2.m4a.mp3",
+    "condition": "baseline_clean",
+    "text": "Kita mulai dari baris include stdio.h, supaya kita bisa memakai fungsi printf. Di fungsi main, baris pertama mendeklarasikan array a bertipe int dengan tiga elemen, diinisialisasi sepuluh, dua puluh, dan tiga puluh. Dalam baris yang sama kita deklarasikan juga variabel total dengan nilai awal nol, supaya tidak berisi nilai sampah. Baris berikutnya adalah perulangan for. Variabel i dimulai dari nol, kondisinya i lebih kecil dari tiga, dan i plus plus sebagai increment. Karena body-nya satu statement, kurung kurawal boleh dihilangkan. Di dalamnya, total plus sama dengan a kurung siku i menambahkan elemen ke-i ke total. Setelah loop selesai, printf mencetak total dengan persen d. Hasilnya enam puluh."
+  },
+  {
+    "id": "baseline_03",
+    "file": "evaluation/audio_samples/baseline_clean/Baseline 3.m4a.mp3",
+    "condition": "baseline_clean",
+    "text": "Kita mulai dari baris include stdio.h, supaya kita bisa memakai fungsi printf. Kita mulai dari fungsi tukar yang bertipe void karena tidak mengembalikan nilai. Parameternya int bintang a dan int bintang b, artinya keduanya pointer yang menyimpan alamat memori sebuah integer. Baris pertama di dalam fungsi, int t sama dengan bintang a, mengambil nilai yang ditunjuk a dan menyimpannya di t. Lalu bintang a sama dengan bintang b menyalin nilai b ke lokasi a. Terakhir bintang b sama dengan t mengisi lokasi b dengan nilai lama a. Di main, x bernilai satu dan y bernilai dua. Kita panggil tukar dengan ampersand x dan ampersand y, yaitu alamat variabelnya. Hasil printf: dua dan satu."
+  },
+   {
+    "id": "noisy_01",
+    "file": "evaluation/audio_samples/exp1_noisy_class/Noise 1.m4a.mp3",
+    "condition": "exp1_noisy_class",
+    "text": "Kita mulai dari baris include stdio.h, supaya kita bisa memakai fungsi printf. Di main, variabel hari bertipe int kita isi dengan dua. Lalu kita pakai pernyataan switch dengan hari sebagai ekspresi yang diperiksa. Setiap case mewakili satu kemungkinan nilai. Untuk case satu, printf mencetak Senin, lalu break menghentikan eksekusi switch. Untuk case dua, mencetak Selasa. Karena nilai hari adalah dua, case inilah yang dijalankan. Perhatikan pentingnya break. Tanpa break, program akan terus menjalankan case berikutnya, yang disebut fall-through. Bagian default berfungsi seperti else, yaitu dijalankan kalau tidak ada case yang cocok. Outputnya Selasa."
+  },
+  {
+    "id": "noisy_02",
+    "file": "evaluation/audio_samples/exp1_noisy_class/Noise 2.m4a.mp3",
+    "condition": "exp1_noisy_class",
+    "text": "Kita mulai dengan dua include. Stdio.h untuk printf, dan string.h karena kita akan memakai fungsi strlen. Di main, kita deklarasikan array char bernama s tanpa menyebut ukuran, dan diisi string codetalk. Compiler akan menghitung ukurannya otomatis, yaitu delapan karakter ditambah satu null terminator di akhir, jadi sembilan byte. Lalu fungsi strlen menghitung panjang string sampai ketemu null terminator, dan tidak ikut menghitung null itu sendiri. Hasilnya bertipe size_t, jadi format specifier-nya persen z u. Outputnya delapan."
+  },
+  {
+    "id": "noisy_03",
+    "file": "evaluation/audio_samples/exp1_noisy_class/Noise 3.m4a.mp3",
+    "condition": "exp1_noisy_class",
+    "text": "Kita mulai dari baris include stdio.h, supaya kita bisa memakai fungsi printf. Di main, kita deklarasikan array a dengan empat elemen: tiga, sembilan, dua, dan tujuh. Di baris yang sama, variabel max diinisialisasi dengan a kurung siku nol, yaitu elemen pertama, sebagai kandidat nilai terbesar sementara. Lalu perulangan for dimulai dari i sama dengan satu, bukan nol, karena elemen pertama sudah dipakai sebagai nilai awal. Kondisinya i lebih kecil dari empat. Di dalam loop ada if: kalau a kurung siku i lebih besar dari max, maka max diperbarui dengan nilai a i. Setelah loop berakhir, max berisi nilai terbesar, dan printf mencetaknya. Hasilnya sembilan. Kompleksitasnya linear, karena setiap elemen hanya diperiksa satu kali."
+  },
+  {
+    "id": "noisy_04",
+    "file": "evaluation/audio_samples/exp1_noisy_class/Noise 4.m4a.mp3",
+    "condition": "exp1_noisy_class",
+    "text": "Kita mulai dengan dua include. Stdio.h untuk printf, dan stdlib.h karena di dalamnya ada fungsi malloc dan free. Di main, kita deklarasikan p bertipe int bintang, yaitu pointer ke integer. Pointer ini diisi dengan hasil malloc, yang meminta memori dari heap sebesar tiga dikali sizeof int. Pada sistem umum, sizeof int adalah empat byte, jadi totalnya dua belas byte, cukup untuk tiga integer. Lalu perulangan for mengisi tiap elemen dengan i dikali sepuluh, jadi isinya nol, sepuluh, dan dua puluh. Pointer p bisa diakses seperti array, karena p kurung siku i ekuivalen dengan bintang kurung p plus i. Printf mencetak elemen indeks dua, yaitu dua puluh. Terakhir, free p mengembalikan memori ke heap. Tanpa free, terjadi memory leak."
+  },
+  {
+    "id": "heavy_01",
+    "file": "evaluation/audio_samples/exp2_heavy_cs_terms/Fast_speech 1.m4a.mp3",
+    "condition": "exp2_heavy_cs_terms",
+    "text": "Kita mulai dengan include stdio.h agar bisa memakai printf. Di fungsi main, kita deklarasikan variabel angka bertipe int dengan nilai tujuh. Lalu ada percabangan if. Kondisinya angka persen dua sama dengan sama dengan nol. Tanda persen adalah operator modulo, yaitu sisa hasil bagi. Kalau sisa bagi angka oleh dua adalah nol, berarti bilangan genap, dan printf mencetak Genap. Kalau tidak, blok else dijalankan dan mencetak Ganjil. Perhatikan bahwa dua tanda sama dengan adalah operator perbandingan, bukan assignment. Karena tujuh dibagi dua bersisa satu, kondisinya salah, sehingga outputnya Ganjil.",
+    "key_terms": []
+  },
+  {
+    "id": "heavy_02",
+    "file": "evaluation/audio_samples/exp2_heavy_cs_terms/Fast_speech 2.m4a.mp3",
+    "condition": "exp2_heavy_cs_terms",
+    "text": "Kita mulai dari baris include stdio.h, supaya kita bisa memakai fungsi printf. Di main, kita deklarasikan variabel c bertipe float dengan nilai tiga puluh koma nol, mewakili suhu dalam Celsius. Baris berikutnya mendeklarasikan variabel f, juga float, yang diisi dengan rumus c dikali sembilan, dibagi lima, ditambah tiga puluh dua. Operator dikali dan dibagi punya prioritas lebih tinggi dari tambah, jadi dihitung lebih dulu, dari kiri ke kanan. Karena c bertipe float, seluruh perhitungan dilakukan secara desimal. Lalu printf mencetak c dan f dengan format persen titik satu f, yaitu satu angka di belakang koma. Hasilnya tiga puluh derajat Celsius sama dengan delapan puluh enam derajat Fahrenheit.",
+    "key_terms": []
+  },
+  {
+    "id": "heavy_03",
+    "file": "evaluation/audio_samples/exp2_heavy_cs_terms/Fast_speech 3.m4a.mp3",
+    "condition": "exp2_heavy_cs_terms",
+    "text": "Kita mulai dari baris include stdio.h, supaya kita bisa memakai fungsi printf. Di main, kita deklarasikan variabel i bertipe int dengan nilai awal tiga. Lalu kita pakai perulangan while dengan kondisi i lebih besar dari nol. Selama kondisi ini benar, blok di dalam kurung kurawal akan terus dijalankan. Di dalamnya, printf mencetak nilai i, lalu i minus minus mengurangi nilai i sebanyak satu. Langkah pengurangan ini penting, karena tanpanya kondisi tidak akan pernah salah dan terjadi infinite loop. Jadi iterasi pertama mencetak tiga, kedua mencetak dua, ketiga mencetak satu. Setelah i menjadi nol, kondisi bernilai salah dan perulangan berhenti.",
+    "key_terms": []
+  }
+]
